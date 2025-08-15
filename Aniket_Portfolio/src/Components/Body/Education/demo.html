@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accordion with Vertical Expanding Image</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f8fafd;
+    margin: 0;
+    padding: 0;
+  }
+
+  .education-container {
+    display: flex;
+    max-width: 1000px;
+    margin: 50px auto;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  /* LEFT SIDE IMAGE HOLDER */
+  .eduImage-holder {
+    width: 250px; /* Fixed width */
+    height: 200px; /* Default height */
+    background: url('https://via.placeholder.com/400x400') center/cover no-repeat;
+    transition: height 0.5s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .eduImage-holder img {
+    max-width: 90%;
+    height: auto;
+  }
+
+  /* Expanded vertical height */
+  .expanded {
+    height: 350px; /* Taller height when accordion is open */
+  }
+
+  /* RIGHT SIDE ACCORDION */
+  .eduAccordion {
+    flex: 1;
+    padding: 20px;
+  }
+
+  .eduAccordion-item {
+    border-bottom: 1px solid #ddd;
+  }
+
+  .eduAccordion-header {
+    background: none;
+    border: none;
+    width: 100%;
+    padding: 15px 0;
+    font-size: 18px;
+    cursor: pointer;
+    outline: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /* Title & date container */
+  .eduAccordion-title {
+    display: flex;
+    justify-content: space-between;
+    flex: 1;
+  }
+
+  .eduAccordion-title span {
+    font-weight: normal;
+  }
+
+  /* Icon styling */
+  .eduAccordion-icon {
+    margin-left: 15px;
+    font-weight: bold;
+    font-size: 20px;
+    color: #007acc;
+    transition: transform 0.3s ease;
+  }
+
+  .eduAccordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+    background: #f9fbfd;
+    padding: 0 0;
+  }
+
+  .eduAccordion-content.open {
+    padding: 10px 0;
+  }
+
+  .eduAccordion-content p {
+    margin: 0;
+    color: #333;
+  }
+</style>
+</head>
+<body>
+
+<div class="education-container">
+  <div class="eduImage-holder" id="eduImageHolder">
+    <img src="https://via.placeholder.com/150" alt="Education Icon">
+  </div>
+  <div class="eduAccordion">
+    <div class="eduAccordion-item">
+      <button class="eduAccordion-header">
+        <div class="eduAccordion-title">
+          <span>MSc IT Master Degree</span>
+          <span>2010 - 2012</span>
+        </div>
+        <span class="eduAccordion-icon">+</span>
+      </button>
+      <div class="eduAccordion-content">
+        <p>Harvard University is an educational institution that offers graduate, professional, and research programs in the fields of and public health.<br>
+        <b>Harvard University, Cambridge, MA, United States</b></p>
+      </div>
+    </div>
+    <div class="eduAccordion-item">
+      <button class="eduAccordion-header">
+        <div class="eduAccordion-title">
+          <span>BCA College Complete Course</span>
+          <span>2007 - 2010</span>
+        </div>
+        <span class="eduAccordion-icon">+</span>
+      </button>
+      <div class="eduAccordion-content">
+        <p>Details about BCA college course go here.</p>
+      </div>
+    </div>
+    <div class="eduAccordion-item">
+      <button class="eduAccordion-header">
+        <div class="eduAccordion-title">
+          <span>High / Higher Secondary School</span>
+          <span>1999 - 2007</span>
+        </div>
+        <span class="eduAccordion-icon">+</span>
+      </button>
+      <div class="eduAccordion-content">
+        <p>Details about high school education go here.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const headers = document.querySelectorAll(".eduAccordion-header");
+  const imageHolder = document.getElementById("eduImageHolder");
+
+  headers.forEach(header => {
+    header.addEventListener("click", function () {
+      const content = this.parentElement.querySelector(".eduAccordion-content");
+      const icon = this.querySelector(".eduAccordion-icon");
+      const isOpen = content.classList.contains("open");
+
+      // Close all
+      document.querySelectorAll(".eduAccordion-content").forEach(c => {
+        c.classList.remove("open");
+        c.style.maxHeight = null;
+      });
+      document.querySelectorAll(".eduAccordion-icon").forEach(i => i.textContent = "+");
+      imageHolder.classList.remove("expanded");
+
+      // Open selected
+      if (!isOpen) {
+        content.classList.add("open");
+        content.style.maxHeight = content.scrollHeight + "px";
+        icon.textContent = "–"; // Switch to minus
+        imageHolder.classList.add("expanded");
+      }
+    });
+  });
+</script>
+
+</body>
+</html>

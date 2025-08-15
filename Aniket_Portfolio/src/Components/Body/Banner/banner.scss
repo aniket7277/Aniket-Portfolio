@@ -1,0 +1,163 @@
+.bannerContainer {
+    max-width: 1400px;
+    margin-top: 30px;
+
+    .bannerContent {
+        margin: auto 0;
+        display: flex;
+        flex-wrap: wrap;
+
+        .bannerLeft {
+            width: 60%;
+            text-align: left;
+
+            .tagline {
+                font-weight: 700;
+                letter-spacing: .8px;
+                padding: .5rem 0.625rem;
+                background: linear-gradient(90.21deg, rgba(170, 54, 124, 0.5) -5.91%, rgba(74, 47, 189, 0.5) 111.58%);
+                font-size: 1.25em;
+                margin-bottom: 1rem;
+                display: inline-block;
+            }
+
+            h1 {
+                height: 145px;
+                font-size: 4.0625em;
+                font-weight: 700;
+                letter-spacing: .8px;
+                line-height: 1;
+                margin-bottom: 1.25rem;
+                display: block;
+                text-align: left;
+                background: -webkit-linear-gradient(#fff, #696969);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+
+                span {
+                    background: 0 0;
+                    background-image: linear-gradient(120deg, rgba(255, 200, 53, 0.8) 0, rgba(255, 200, 53, 0.8) 100%);
+                    background-repeat: no-repeat;
+                    background-size: 0 0.3em;
+                    background-position: 0 80%;
+                    position: relative;
+                    background-size: 100% 0.25em;
+                    animation-delay: 1s;
+                    background: -webkit-linear-gradient(#fff, #696969);
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                }
+            }
+
+            p {
+                color: #B8B8B8;
+                font-size: 1.125em;
+                letter-spacing: .8px;
+                line-height: 1.5em;
+                width: 96%;
+            }
+
+            .leftBannerbuttonContainer {
+                display: flex;
+                gap: 60px;
+                flex-wrap: wrap;
+
+                button {
+                    cursor: pointer;
+                    color: #fff;
+                    font-weight: 700;
+                    font-size: 1.25em;
+                    margin-top: 3.75rem;
+                    letter-spacing: .8px;
+                    display: flex;
+                    align-items: center;
+
+                    svg {
+                        font-size: 1.5625em;
+                        margin-left: 0.625rem;
+                        transition: 0.3s ease-in-out;
+                        line-height: 1;
+                    }
+                }
+
+                button:hover svg {
+                    margin-left: 1.5625rem;
+                }
+            }
+        }
+
+        .bannerRight {
+            img {
+                animation: updown 3s linear infinite;
+                max-width: 100%;
+                height: auto;
+                border-radius: 16px;
+            }
+
+            @keyframes updown {
+                0% {
+                    transform: translateY(-20px);
+                }
+
+                50% {
+                    transform: translateY(20px);
+                }
+
+                100% {
+                    transform: translateY(-20px);
+                }
+            }
+        }
+    }
+}
+
+// Responsive styles
+@media (max-width: 900px) {
+    .bannerContainer {
+        .bannerContent {
+            flex-direction: column;
+            align-items: center;
+
+            .bannerLeft {
+                width: 100%;
+                text-align: center;
+
+                h1 {
+                    font-size: 2.5em;
+                    height: auto;
+                }
+                .tagline {
+                    font-size: 1em;
+                }
+                .leftBannerbuttonContainer {
+                    gap: 20px;
+                    justify-content: center;
+                    button {
+                        margin-top: 2rem;
+                        font-size: 1em;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .bannerContainer {
+        padding: 0 10px;
+        .bannerContent {
+            .bannerLeft {
+                h1 {
+                    font-size: 1.5em;
+                }
+                .tagline {
+                    width: 100%;
+                    font-size: 0.9em;
+                }
+                p {
+                    font-size: 1em;
+                }
+            }
+        }
+    }
+}

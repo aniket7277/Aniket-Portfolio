@@ -1,0 +1,293 @@
+//   .education-container {
+//       display: flex;
+//       margin: 50px auto;
+//       border-radius: 8px;
+//       overflow: hidden;
+//       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);box-shadow: inset 0 0 0.5px 1px hsla(0, 0%,  
+//               100%, 0.075),
+//               /* shadow ring 👇 */
+//               0 0 0 1px hsla(0, 0%, 0%, 0.05),
+//               /* multiple soft shadows 👇 */
+//               0 0.3px 0.4px hsla(0, 0%, 0%, 0.02),
+//               0 0.9px 1.5px hsla(0, 0%, 0%, 0.045),
+//               0 3.5px 6px hsla(0, 0%, 0%, 0.09);
+//       /* LEFT SIDE IMAGE HOLDER */
+//       .eduImage-holder {
+//           width: 250px;
+//           /* Fixed width */
+//           background: linear-gradient(90.21deg, rgba(170, 54, 124, 0.5) -5.91%, rgba(74, 47, 189, 0.5) 111.58%);
+//           transition: height 0.5s ease;
+//           display: flex;
+//           align-items: center;
+//           justify-content: center;
+
+//           img {
+//               max-width: 90%;
+//               height: auto;
+//           }
+//       }
+
+//       /* Expanded vertical height */
+//       .expanded {
+//           height: 350px;
+//           /* Taller height when accordion is open */
+//       }
+
+//       /* RIGHT SIDE ACCORDION */
+//       .eduAccordion {
+//           flex: 1;
+//           padding: 20px;
+//           background-color: transparent;
+
+//           .eduAccordion-item {
+//               border-bottom: 1px solid rgba(255, 255, 255, .06);
+
+//               .eduAccordion-button {
+
+//                   background: none;
+//                   border: none;
+//                   width: 100%;
+//                   padding: 15px 0;
+//                   font-size: 18px;
+//                   cursor: pointer;
+//                   outline: none;
+//                   display: flex;
+//                   justify-content: space-between;
+//                   align-items: center;
+//                   color: -webkit-linear-gradient(#fff, #696969);
+//                   ;
+
+//                   /* Title & date container */
+//                   .eduAccordion-title {
+//                       display: flex;
+//                       justify-content: space-between;
+//                       flex: 1;
+
+//                       span {
+//                           font-weight: normal;
+//                       }
+
+//                       .eduTime {
+//                           background: linear-gradient(90.21deg, rgba(170, 54, 124, 0.5) -5.91%, rgba(74, 47, 189, 0.5) 111.58%);
+//                           padding: 7px 30px;
+//                           color: var(--white);
+//                           display: inline-block;
+//                           border-radius: 30px;
+//                       }
+//                   }
+
+//                   /* Icon styling */
+//                   .eduAccordion-icon {
+//                       margin-left: 15px;
+//                       font-weight: bold;
+//                       font-size: 20px;
+//                       color: #007acc;
+//                       transition: transform 0.3s ease;
+//                   }
+
+//               }
+
+//               .eduAccordion-content {
+//                   max-height: 0;
+//                   overflow: hidden;
+//                   transition: max-height 0.4s ease, padding 0.4s ease;
+//                   padding: 0 0;
+//                   text-align: left;
+
+//                   .open {
+//                       padding: 10px 0;
+//                   }
+
+//                   p {
+//                       margin: 0;
+//                   }
+//                   .eduLocation{
+//                     display: block;
+//                     text-align: end;
+//                     margin-top: 10px;
+//                     margin-bottom: 10px;
+//                   }
+
+//               }
+//           }
+
+
+//       }
+//   }
+
+.education-container {
+    display: flex;
+    margin: 50px auto;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow:
+        inset 0 0 0.5px 1px hsla(0, 0%, 100%, 0.075),
+        0 0 0 1px hsla(0, 0%, 0%, 0.05),
+        0 0.3px 0.4px hsla(0, 0%, 0%, 0.02),
+        0 0.9px 1.5px hsla(0, 0%, 0%, 0.045),
+        0 3.5px 6px hsla(0, 0%, 0%, 0.09);
+}
+
+/* LEFT SIDE IMAGE HOLDER */
+.education-container .eduImage-holder {
+    width: 250px;
+    background: linear-gradient(
+        90.21deg,
+        rgba(170, 54, 124, 0.5) -5.91%,
+        rgba(74, 47, 189, 0.5) 111.58%
+    );
+    transition: height 0.5s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.education-container .eduImage-holder img {
+    max-width: 90%;
+    height: auto;
+}
+
+.education-container .expanded {
+    height: 350px;
+}
+
+/* RIGHT SIDE ACCORDION */
+.education-container .eduAccordion {
+    flex: 1;
+    padding: 20px;
+    background-color: transparent;
+}
+
+.education-container .eduAccordion-item {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.education-container .eduAccordion-button {
+    background: none;
+    border: none;
+    width: 100%;
+    padding: 15px 0;
+    font-size: 18px;
+    cursor: pointer;
+    outline: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.education-container .eduAccordion-title {
+    display: flex;
+    justify-content: space-between;
+    flex: 1;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.education-container .eduTime {
+    background: linear-gradient(
+        90.21deg,
+        rgba(170, 54, 124, 0.5) -5.91%,
+        rgba(74, 47, 189, 0.5) 111.58%
+    );
+    padding: 7px 20px;
+    color: var(--white);
+    display: inline-block;
+    border-radius: 30px;
+    font-size: 0.9rem;
+}
+
+.education-container .eduAccordion-icon {
+    margin-left: 15px;
+    font-weight: bold;
+    font-size: 20px;
+    color: #007acc;
+    transition: transform 0.3s ease;
+}
+
+.education-container .eduAccordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+    padding: 0;
+    text-align: left;
+}
+
+.education-container .eduLocation {
+    display: block;
+    text-align: end;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* ======= TABLET VIEW ======= */
+@media (max-width: 1024px) {
+    .education-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .education-container .eduImage-holder {
+        width: 100%;
+        height: 200px;
+        img{
+            height: inherit;
+        }
+    }
+
+    .education-container .expanded {
+        height: auto;
+    }
+
+    .education-container .eduAccordion {
+        width: 100%;
+        padding: 15px;
+        .eduAccordion-title{
+            span{
+                margin-left: 15px;
+            }
+        }
+    }
+}
+
+/* ======= MOBILE VIEW ======= */
+@media (max-width: 600px) {
+    .education-container {
+        margin: 20px auto;
+    }
+
+    .education-container .eduImage-holder {
+        height: 180px;
+        img{
+            height: inherit;
+        }
+    }
+
+    .education-container .eduAccordion-button {
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+        padding-right: 10px;
+        padding-left: 10px;
+    }
+
+    .education-container .eduAccordion-title {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .education-container .eduTime {
+        font-size: 0.8rem;
+        padding: 5px 15px;
+        margin: 0 auto;
+    }
+
+    .education-container .eduAccordion-content {
+        font-size: 0.9rem;
+                padding: 5px 10px;
+    }
+
+    .education-container .eduLocation {
+        text-align: left;
+    }
+}

@@ -1,0 +1,12 @@
+import '../Components/Header/Logo/logo.css';
+import '../Components/Header/MegaMenu/Megamenu.css';
+import '../Components/Header/header.css';
+import '../Components/Body/Banner/banner.scss';
+import '../Components/Body/Skills/skills.scss';
+import '../Components/Body/Projects/project.scss';
+import '../Components/Body/Experience/experience.scss';
+import '../Components/Body/Education/education.scss';
+import '../Components/Header/Hamburger/hamburger.css';
+import '../Components/Body/ContactUs/contact.scss';
+import '../Components/Footer/footer.scss';
+import '../Components/ScrollToTop/ScrollToTop.scss'

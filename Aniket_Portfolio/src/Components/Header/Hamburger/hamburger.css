@@ -1,0 +1,53 @@
+/* HamburgerMenu css */
+.hamburger-top,
+.hamburger-middle,
+.hamburger-bottom {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  transform-origin: center;
+}
+
+/* Initial State */
+.closed.hamburger-top,
+.closed.hamburger-middle,
+.closed.hamburger-bottom {
+  transform: rotate(0deg);
+  opacity: 1;
+}
+.HamburgerMenu {
+  height: 25px;
+  margin: auto 0;
+  /* position: absolute; */
+  z-index: 100;
+  left: 50px;
+  margin-top: 15px;
+  z-index: 100000000;
+}
+.z.hamburger-top {
+  transform: rotate(35deg) translate(2px, 2px);
+}
+.z.hamburger-middle {
+  transform: scaleX(1); /*Keep it horizontal*/
+  opacity: 1;
+}
+.z.hamburger-bottom {
+  transform: rotate(35deg) translate(2px, -2px);
+}
+
+/* Cross (X) State */
+.open.hamburger-top {
+  transform: rotate(45deg) translateY(9px);
+}
+.open.hamburger-middle {
+  opacity: 0;
+}
+.open.hamburger-bottom {
+  transform: rotate(-45deg) translateY(-9px);
+}
+.mobileHeader {
+  justify-content: space-between;
+  width: 100%;
+
+  button {
+    height: 40px;
+  }
+}

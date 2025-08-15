@@ -1,0 +1,107 @@
+.skillsHeader,
+.projectHeader,
+.experienceHeader {
+    margin-top: 30px;
+
+    h1 {
+        mark {
+            color: white;
+            background: 0 0;
+            background-image: linear-gradient(120deg, rgba(255, 200, 53, 0.8) 0, rgba(255, 200, 53, 0.8) 100%);
+            background-repeat: no-repeat;
+            background-size: 0 0.3em;
+            background-position: 0 80%;
+            position: relative;
+            background-size: 100% 0.25em;
+            animation-delay: 1s;
+        }
+    }
+}
+
+.scroll-wrapper {
+    margin-top: 30px;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    mask: linear-gradient(90deg, transparent, white 20%, white 80%, transparent);
+}
+
+.scroll-container {
+    display: flex;
+    white-space: nowrap;
+    overflow-x: scroll;
+    scroll-behavior: auto;
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE 10+ */
+}
+
+.scroll-container::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Opera */
+}
+
+.scroll-item {
+    min-width: 150px;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    background: #222;
+    color: #fff;
+    margin-right: 1rem;
+    white-space: nowrap;
+    background: linear-gradient(50deg, #121212 20%, #1d1c1c);
+    border-radius: 70px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 50px 37px;
+
+    .icon-container {
+        text-align: center;
+        padding: 15px;
+        border-radius: 50%;
+        box-shadow: none;
+        background: linear-gradient(90deg, rgb(25, 24, 24) 20%, rgb(49, 44, 44));
+        img {
+            width: 60px;
+        }
+    }
+}
+
+// Responsive styles
+@media (max-width: 900px) {
+    .scroll-item {
+        min-width: 120px;
+        height: 180px;
+        padding: 15px 5px;
+        font-size: 1em;
+        .icon-container img {
+            width: 30px;
+        }
+        h2{
+            font-size: 0.8rem;
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .scroll-wrapper {
+        margin-top: 15px;
+    }
+    .scroll-item {
+        min-width: 90px;
+        height: 120px;
+        padding: 15px 8px;
+        font-size: 0.9em;
+        margin-right: 0.5rem;
+        .icon-container img {
+            width: 28px;
+        }
+        h2{
+            font-size: 0.8rem;
+        }
+    }
+}
